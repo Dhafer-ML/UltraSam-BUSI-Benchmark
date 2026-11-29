@@ -1,0 +1,4 @@
+split,n_total,n_lesion,n_normal
+train,465,393,72
+val,58,49,9
+test,59,50,9

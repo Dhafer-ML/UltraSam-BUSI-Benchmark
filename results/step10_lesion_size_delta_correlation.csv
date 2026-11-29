@@ -1,0 +1,5 @@
+comparison_id,cohort,unit,n_units,spearman_rho,spearman_p
+lora_vs_medsam,BUSI,image,50,-0.16619447779111643,0.24870835467986044
+lora_vs_medsam,BUSI_WHU,patient,816,0.07503072164089959,0.03210973037414556
+lora_vs_zero,BUSI,image,50,-0.04614645858343337,0.7503171978784031
+lora_vs_zero,BUSI_WHU,patient,816,-0.01788962630692,0.6098501291961178

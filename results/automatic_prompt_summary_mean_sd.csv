@@ -1,0 +1,5 @@
+,automatic_all_lesion_Dice,automatic_all_lesion_Dice,automatic_all_lesion_IoU,automatic_all_lesion_IoU,conditional_Dice_detected_only,conditional_Dice_detected_only,lesion_prompt_coverage,lesion_prompt_coverage,detector_localization_recall_iou50,detector_localization_recall_iou50
+,mean,std,mean,std,mean,std,mean,std,mean,std
+cohort,,,,,,,,,,
+BUSI,0.7218358540448082,0.0020076423020272734,0.6622553445934501,0.00308569761202765,0.8593283976723907,0.0023900503595562406,0.84,0.0,0.8000000000000002,0.0
+BUSI_WHU,0.5523595917628005,0.0008734897048406193,0.5000847332985249,0.0013749543187699363,0.8491498201726636,0.0013428274566952077,0.6504854368932039,0.0,0.5792880258899676,0.0

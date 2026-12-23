@@ -1,5 +1,0 @@
-tag,dataset,diagnosis,img_id,Dice,IoU
-internal_benign,Internal BUSI,Benign,10,0.953190583368818,0.9105674521312143
-internal_malignant,Internal BUSI,Malignant,17,0.9211150552648845,0.8537657882426322
-external_benign,External BUSI-WHU,Benign,160,0.9231260987693783,0.8572276639952509
-external_malignant,External BUSI-WHU,Malignant,687,0.9287954135124006,0.867056979804252

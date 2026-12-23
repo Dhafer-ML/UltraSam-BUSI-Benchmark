@@ -1,3 +1,0 @@
-threshold,tp_iou50,fp,fn,tn_normal,precision_iou50,recall_iou50,f1_iou50,lesion_n,lesion_prompt_coverage,lesion_localization_recall_iou50,mean_box_iou_detected_lesions,normal_n,normal_fp,normal_detector_fp_rate,normal_detector_specificity,cohort
-0.7,40,4,10,7,0.9090909090909091,0.8,0.8510638297872342,50,0.84,0.8,0.7712701771914833,9,2,0.2222222222222222,0.7777777777777778,BUSI
-0.7,537,66,390,0,0.8905472636815921,0.5792880258899676,0.7019607843137255,927,0.6504854368932039,0.5792880258899676,0.7438543951993383,0,0,,,BUSI_WHU

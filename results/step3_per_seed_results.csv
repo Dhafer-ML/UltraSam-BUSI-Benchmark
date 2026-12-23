@@ -1,7 +1,0 @@
-model,seed,best_iter,val_Dice,val_IoU,test_Dice,test_IoU,test_Precision,test_Recall,test_Specificity,test_Accuracy,mask_AP,mask_AP50,mask_AP75,source,best_checkpoint
-SAM,20261124,1000,0.8976,0.8184,0.9161,0.8477,0.9088,0.9277,0.9905,0.9827,0.72,1.0,0.897,Step-3 matched-seed run,C:\Users\pro\Breast cancer aldubayani models\busi_clean_benchmark\step3_matched_seed_repeats\sam_sa1b_frozen\runtime_seed_20261124\work\best_busi_Dice_iter_1000.pth
-UltraSam,20261124,3500,0.899,0.8234,0.9148,0.8459,0.9359,0.8984,0.9924,0.9821,0.725,1.0,0.848,Step-3 matched-seed run,C:\Users\pro\Breast cancer aldubayani models\busi_clean_benchmark\step3_matched_seed_repeats\ultrasam_frozen\runtime_seed_20261124\work\best_busi_Dice_iter_3500.pth
-SAM,1336012186,6000,0.9074,0.8337,0.918,0.8513,0.9249,0.915,0.9906,0.9828,0.738,1.0,0.928,completed Step-2 SAM frozen-encoder run,
-UltraSam,1336012186,500,0.9005,0.8254,0.922,0.8576,0.9091,0.9386,0.9897,0.9838,0.761,1.0,0.878,Step-3 matched-seed run,C:\Users\pro\Breast cancer aldubayani models\busi_clean_benchmark\step3_matched_seed_repeats\ultrasam_frozen\runtime_seed_1336012186\work\best_busi_Dice_iter_500.pth
-SAM,1893710234,3500,0.9053,0.8302,0.9185,0.8519,0.9136,0.9281,0.9903,0.9832,0.742,1.0,0.919,Step-3 matched-seed run,C:\Users\pro\Breast cancer aldubayani models\busi_clean_benchmark\step3_matched_seed_repeats\sam_sa1b_frozen\runtime_seed_1893710234\work\best_busi_Dice_iter_3500.pth
-UltraSam,1893710234,6500,0.9024,0.8263,0.9152,0.8469,0.9267,0.9094,0.9923,0.9822,0.733,1.0,0.877,completed frozen-UltraSam reference run,

@@ -1,3 +1,0 @@
-Recommended: place this entire folder anywhere convenient and launch Jupyter from it.
-The notebooks locate the project at C:\Users\pro\Breast cancer aldubayani models on Windows or /workspace/busi_project on RunPod.
-If your project root differs, uncomment BUSI_PROJECT_ROOT in the first code cell of each notebook.
